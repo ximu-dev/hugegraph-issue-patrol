@@ -1,0 +1,374 @@
+{
+  "fixture_notice": "EXPLICITLY MARKED SIMULATED DEMO FIXTURE ONLY. NOT REAL MAINTAINER FEEDBACK AND EXCLUDED FROM FORMAL GROUP C.",
+  "base_rules": "rules/r0.yaml",
+  "candidate_version": "r0.2-sim",
+  "demo_approver": "simulated-maintainer-demo",
+  "scope": "Issues with a merged closing PR where a subsequent human comment reports the bug is still reproducible.",
+  "simulated_feedback": {
+    "feedback_id": "sim-fb-001",
+    "report_id": "sim-demo-report-001",
+    "snapshot_id": "apache__hugegraph#90001@20260918T000000Z",
+    "snapshot_digest": "demo-placeholder-digest",
+    "issue_number": 90001,
+    "original_status": "ABSTAIN",
+    "original_good_first_issue": null,
+    "action": "correct",
+    "corrected_status": "VALID",
+    "corrected_good_first_issue": false,
+    "reason": "Simulated correction: a human reporter confirmed the bug still reproduces after the closing PR was merged, so the issue remains VALID and is not a good_first_issue.",
+    "timestamp": "2026-12-17T00:00:00Z",
+    "source": "simulated"
+  },
+  "candidate_rule": {
+    "rule_id": "r0_post_merge_repro_valid",
+    "version": 1,
+    "stage": "classify",
+    "description": "Keep issue VALID (not good_first_issue) when a merged closing PR is followed by a human still-reproducible report.",
+    "when": {
+      "is_incomplete_critical": false,
+      "has_merged_closing_pr": true,
+      "has_post_merge_repro": true,
+      "linked_implementation_active": false
+    },
+    "then": {
+      "status": "VALID",
+      "good_first_issue": false,
+      "good_first_issue_reason": "Post-merge regression requires maintainer investigation before newcomer assignment.",
+      "reason": "A closing PR was merged, but a later human comment reports the issue is still reproducible; keep VALID.",
+      "evidence_selectors": [
+        "issue",
+        "merged_pr",
+        "post_merge_repro_comment"
+      ]
+    },
+    "approval": "pending"
+  },
+  "samples": [
+    {
+      "snapshot": {
+        "snapshot_id": "apache__hugegraph#90001@20260918T000000Z",
+        "repo": "apache/hugegraph",
+        "issue_number": 90001,
+        "issue_url": "https://github.com/apache/hugegraph/issues/90001",
+        "cutoff_time": "2026-09-18T00:00:00Z",
+        "title": "[SIMULATED FIXTURE] Memory leak still reproduces after closing PR merge",
+        "body": "Synthetic demo fixture representing a bug whose linked PR merged, followed by a post-merge reproduction comment.",
+        "labels": ["bug"],
+        "author": "sim-reporter-1",
+        "created_at": "2026-01-10T00:00:00Z",
+        "updated_at": "2026-05-01T00:00:00Z",
+        "assignees": [],
+        "comments": [
+          {
+            "comment_id": 9000101,
+            "evidence_id": "comment-9000101",
+            "author": "sim-reporter-1",
+            "author_association": "NONE",
+            "is_bot": false,
+            "body": "Tested on latest master after PR #90101 merged, and this issue still reproduces with the same OOM error.",
+            "created_at": "2026-05-01T00:00:00Z",
+            "updated_at": "2026-05-01T00:00:00Z",
+            "url": "https://github.com/apache/hugegraph/issues/90001#issuecomment-9000101"
+          }
+        ],
+        "linked_prs": [
+          {
+            "pr_number": 90101,
+            "evidence_id": "pr-90101",
+            "title": "fix: release cache buffer (fixes #90001)",
+            "body": "Fixes #90001",
+            "author": "sim-dev-1",
+            "state_category": "MERGED",
+            "is_confirmed_link": true,
+            "is_closing_reference": true,
+            "created_at": "2026-02-01T00:00:00Z",
+            "updated_at": "2026-03-01T00:00:00Z",
+            "merged_at": "2026-03-01T00:00:00Z",
+            "closed_at": "2026-03-01T00:00:00Z",
+            "url": "https://github.com/apache/hugegraph/pull/90101"
+          }
+        ],
+        "timeline_events": [],
+        "evidence_table": [
+          {
+            "evidence_id": "issue-90001",
+            "kind": "issue",
+            "source_url": "https://github.com/apache/hugegraph/issues/90001",
+            "visible_at": "2026-01-10T00:00:00Z",
+            "author": "sim-reporter-1",
+            "is_bot": false,
+            "excerpt": "[SIMULATED FIXTURE] Memory leak still reproduces after closing PR merge"
+          },
+          {
+            "evidence_id": "comment-9000101",
+            "kind": "comment",
+            "source_url": "https://github.com/apache/hugegraph/issues/90001#issuecomment-9000101",
+            "visible_at": "2026-05-01T00:00:00Z",
+            "author": "sim-reporter-1",
+            "is_bot": false,
+            "excerpt": "Tested on latest master after PR #90101 merged, and this issue still reproduces"
+          },
+          {
+            "evidence_id": "pr-90101",
+            "kind": "pr",
+            "source_url": "https://github.com/apache/hugegraph/pull/90101",
+            "visible_at": "2026-03-01T00:00:00Z",
+            "author": "sim-dev-1",
+            "is_bot": false,
+            "excerpt": "[MERGED] fix: release cache buffer (fixes #90001)"
+          }
+        ],
+        "completeness": {
+          "is_complete": true,
+          "missing_fields": [],
+          "failure_reasons": []
+        }
+      },
+      "gold": {
+        "snapshot_id": "apache__hugegraph#90001@20260918T000000Z",
+        "issue_number": 90001,
+        "gold_status": "VALID",
+        "gold_good_first_issue": false,
+        "annotation_reason": "Simulated fixture ground truth for trigger case.",
+        "disputed": false,
+        "review_status": "reviewed",
+        "duplicate_group": "sim-90001",
+        "split": "demo"
+      }
+    },
+    {
+      "snapshot": {
+        "snapshot_id": "apache__hugegraph#90002@20260918T000000Z",
+        "repo": "apache/hugegraph",
+        "issue_number": 90002,
+        "issue_url": "https://github.com/apache/hugegraph/issues/90002",
+        "cutoff_time": "2026-09-18T00:00:00Z",
+        "title": "[SIMULATED FIXTURE] Query timeout still happens after patch PR",
+        "body": "Synthetic non-trigger replay fixture with merged PR and later reproduction report.",
+        "labels": ["bug"],
+        "author": "sim-reporter-2",
+        "created_at": "2026-01-12T00:00:00Z",
+        "updated_at": "2026-05-10T00:00:00Z",
+        "assignees": [],
+        "comments": [
+          {
+            "comment_id": 9000201,
+            "evidence_id": "comment-9000201",
+            "author": "sim-user-9",
+            "author_association": "NONE",
+            "is_bot": false,
+            "body": "Still broken on 1.5.0 even after the PR merged; query still fails on large graphs.",
+            "created_at": "2026-05-10T00:00:00Z",
+            "updated_at": "2026-05-10T00:00:00Z",
+            "url": "https://github.com/apache/hugegraph/issues/90002#issuecomment-9000201"
+          }
+        ],
+        "linked_prs": [
+          {
+            "pr_number": 90102,
+            "evidence_id": "pr-90102",
+            "title": "fix: increase default traversal timeout",
+            "body": "Closes #90002",
+            "author": "sim-dev-2",
+            "state_category": "MERGED",
+            "is_confirmed_link": true,
+            "is_closing_reference": true,
+            "created_at": "2026-02-05T00:00:00Z",
+            "updated_at": "2026-03-10T00:00:00Z",
+            "merged_at": "2026-03-10T00:00:00Z",
+            "closed_at": "2026-03-10T00:00:00Z",
+            "url": "https://github.com/apache/hugegraph/pull/90102"
+          }
+        ],
+        "timeline_events": [],
+        "evidence_table": [
+          {
+            "evidence_id": "issue-90002",
+            "kind": "issue",
+            "source_url": "https://github.com/apache/hugegraph/issues/90002",
+            "visible_at": "2026-01-12T00:00:00Z",
+            "author": "sim-reporter-2",
+            "is_bot": false,
+            "excerpt": "[SIMULATED FIXTURE] Query timeout still happens after patch PR"
+          },
+          {
+            "evidence_id": "comment-9000201",
+            "kind": "comment",
+            "source_url": "https://github.com/apache/hugegraph/issues/90002#issuecomment-9000201",
+            "visible_at": "2026-05-10T00:00:00Z",
+            "author": "sim-user-9",
+            "is_bot": false,
+            "excerpt": "Still broken on 1.5.0 even after the PR merged"
+          },
+          {
+            "evidence_id": "pr-90102",
+            "kind": "pr",
+            "source_url": "https://github.com/apache/hugegraph/pull/90102",
+            "visible_at": "2026-03-10T00:00:00Z",
+            "author": "sim-dev-2",
+            "is_bot": false,
+            "excerpt": "[MERGED] fix: increase default traversal timeout"
+          }
+        ],
+        "completeness": {
+          "is_complete": true,
+          "missing_fields": [],
+          "failure_reasons": []
+        }
+      },
+      "gold": {
+        "snapshot_id": "apache__hugegraph#90002@20260918T000000Z",
+        "issue_number": 90002,
+        "gold_status": "VALID",
+        "gold_good_first_issue": false,
+        "annotation_reason": "Simulated fixture ground truth for non-trigger replay item.",
+        "disputed": false,
+        "review_status": "reviewed",
+        "duplicate_group": "sim-90002",
+        "split": "demo"
+      }
+    },
+    {
+      "snapshot": {
+        "snapshot_id": "apache__hugegraph#90003@20260918T000000Z",
+        "repo": "apache/hugegraph",
+        "issue_number": 90003,
+        "issue_url": "https://github.com/apache/hugegraph/issues/90003",
+        "cutoff_time": "2026-09-18T00:00:00Z",
+        "title": "[SIMULATED FIXTURE] Cleanly merged fix without repro",
+        "body": "Synthetic regression-guard fixture: should remain LIKELY_FIXED.",
+        "labels": ["bug"],
+        "author": "sim-reporter-3",
+        "created_at": "2026-01-15T00:00:00Z",
+        "updated_at": "2026-03-15T00:00:00Z",
+        "assignees": [],
+        "comments": [],
+        "linked_prs": [
+          {
+            "pr_number": 90103,
+            "evidence_id": "pr-90103",
+            "title": "fix: null check on schema edge",
+            "body": "Resolves #90003",
+            "author": "sim-dev-3",
+            "state_category": "MERGED",
+            "is_confirmed_link": true,
+            "is_closing_reference": true,
+            "created_at": "2026-02-15T00:00:00Z",
+            "updated_at": "2026-03-15T00:00:00Z",
+            "merged_at": "2026-03-15T00:00:00Z",
+            "closed_at": "2026-03-15T00:00:00Z",
+            "url": "https://github.com/apache/hugegraph/pull/90103"
+          }
+        ],
+        "timeline_events": [],
+        "evidence_table": [
+          {
+            "evidence_id": "issue-90003",
+            "kind": "issue",
+            "source_url": "https://github.com/apache/hugegraph/issues/90003",
+            "visible_at": "2026-01-15T00:00:00Z",
+            "author": "sim-reporter-3",
+            "is_bot": false,
+            "excerpt": "[SIMULATED FIXTURE] Cleanly merged fix without repro"
+          },
+          {
+            "evidence_id": "pr-90103",
+            "kind": "pr",
+            "source_url": "https://github.com/apache/hugegraph/pull/90103",
+            "visible_at": "2026-03-15T00:00:00Z",
+            "author": "sim-dev-3",
+            "is_bot": false,
+            "excerpt": "[MERGED] fix: null check on schema edge"
+          }
+        ],
+        "completeness": {
+          "is_complete": true,
+          "missing_fields": [],
+          "failure_reasons": []
+        }
+      },
+      "gold": {
+        "snapshot_id": "apache__hugegraph#90003@20260918T000000Z",
+        "issue_number": 90003,
+        "gold_status": "LIKELY_FIXED",
+        "gold_good_first_issue": null,
+        "annotation_reason": "Simulated fixture regression guard: must stay LIKELY_FIXED.",
+        "disputed": false,
+        "review_status": "reviewed",
+        "duplicate_group": "sim-90003",
+        "split": "demo"
+      }
+    },
+    {
+      "snapshot": {
+        "snapshot_id": "apache__hugegraph#90004@20260918T000000Z",
+        "repo": "apache/hugegraph",
+        "issue_number": 90004,
+        "issue_url": "https://github.com/apache/hugegraph/issues/90004",
+        "cutoff_time": "2026-09-18T00:00:00Z",
+        "title": "[SIMULATED FIXTURE] Active Draft PR in progress",
+        "body": "Synthetic regression-guard fixture: should remain VALID with good_first_issue=false.",
+        "labels": ["feature", "good first issue"],
+        "author": "sim-reporter-4",
+        "created_at": "2026-01-20T00:00:00Z",
+        "updated_at": "2026-04-01T00:00:00Z",
+        "assignees": [],
+        "comments": [],
+        "linked_prs": [
+          {
+            "pr_number": 90104,
+            "evidence_id": "pr-90104",
+            "title": "WIP: add pagination support",
+            "body": "Related to #90004",
+            "author": "sim-dev-4",
+            "state_category": "DRAFT",
+            "is_confirmed_link": true,
+            "is_closing_reference": false,
+            "created_at": "2026-03-01T00:00:00Z",
+            "updated_at": "2026-04-01T00:00:00Z",
+            "merged_at": null,
+            "closed_at": null,
+            "url": "https://github.com/apache/hugegraph/pull/90104"
+          }
+        ],
+        "timeline_events": [],
+        "evidence_table": [
+          {
+            "evidence_id": "issue-90004",
+            "kind": "issue",
+            "source_url": "https://github.com/apache/hugegraph/issues/90004",
+            "visible_at": "2026-01-20T00:00:00Z",
+            "author": "sim-reporter-4",
+            "is_bot": false,
+            "excerpt": "[SIMULATED FIXTURE] Active Draft PR in progress"
+          },
+          {
+            "evidence_id": "pr-90104",
+            "kind": "pr",
+            "source_url": "https://github.com/apache/hugegraph/pull/90104",
+            "visible_at": "2026-04-01T00:00:00Z",
+            "author": "sim-dev-4",
+            "is_bot": false,
+            "excerpt": "[DRAFT] WIP: add pagination support"
+          }
+        ],
+        "completeness": {
+          "is_complete": true,
+          "missing_fields": [],
+          "failure_reasons": []
+        }
+      },
+      "gold": {
+        "snapshot_id": "apache__hugegraph#90004@20260918T000000Z",
+        "issue_number": 90004,
+        "gold_status": "VALID",
+        "gold_good_first_issue": false,
+        "annotation_reason": "Simulated fixture regression guard: active Draft PR means VALID and not good_first_issue.",
+        "disputed": false,
+        "review_status": "reviewed",
+        "duplicate_group": "sim-90004",
+        "split": "demo"
+      }
+    }
+  ]
+}

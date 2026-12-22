@@ -1,0 +1,8 @@
+﻿issue,original_missing,original_failure,initial_decision,issue_updated_at,same_title_body_updated_at,completed,final_result
+848,timeline,GitHub HTTP 403 (rate limit),ABSTAIN,2020-02-06T16:44:28Z,true,true,VALID
+851,"comments, timeline",GitHub HTTP 403 (rate limit),ABSTAIN,2020-02-13T12:11:02Z,true,true,VALID
+863,"comments, timeline",GitHub HTTP 403 (rate limit),ABSTAIN,2020-02-24T05:08:27Z,true,true,VALID
+875,timeline,GitHub HTTP 403 (rate limit),ABSTAIN,2020-02-28T12:37:24Z,true,true,NEEDS_INFO
+886,timeline,GitHub HTTP 403 (rate limit),ABSTAIN,2020-03-07T06:00:59Z,true,true,VALID
+889,"comments, timeline",GitHub HTTP 403 (rate limit),ABSTAIN,2020-03-11T11:19:16Z,true,true,VALID
+898,"comments, timeline",GitHub HTTP 403 (rate limit),ABSTAIN,2020-03-17T13:39:23Z,true,true,VALID

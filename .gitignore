@@ -1,0 +1,31 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Real maintainer feedback and local runtime caches
+cache/
+.patrol_cache/
+feedback_real*.csv
+feedback_real*.json
+feedback_real*.jsonl
+
+# Local generated outputs (keep data/ snapshots and annotation sheet)
+/report.md
+/feedback.csv
+/evaluation.md
+/simulated_feedback_report.md
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/

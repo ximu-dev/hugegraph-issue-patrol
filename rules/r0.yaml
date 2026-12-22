@@ -1,0 +1,155 @@
+ruleset_id: hugegraph_backlog_r0
+version: r0.2-demo
+approval_status: approved
+source_type: baseline
+previous_version: r0.1
+rules:
+  - rule_id: r0_incomplete_data_abstain
+    version: 1
+    stage: classify
+    description: Escalate to human review when critical evidence collection is incomplete.
+    when:
+      is_incomplete_critical: true
+    then:
+      status: ABSTAIN
+      reason: Critical issue evidence could not be fully collected; requires manual review.
+      evidence_selectors:
+        - issue
+    approval: approved
+
+  - rule_id: r0_merged_closing_pr
+    version: 1
+    stage: classify
+    description: Suggest LIKELY_FIXED when a confirmed closing PR is merged and no later reproduction or active PR exists.
+    when:
+      is_incomplete_critical: false
+      has_merged_closing_pr: true
+      has_post_merge_repro: false
+      linked_implementation_active: false
+      has_workaround_only: false
+    then:
+      status: LIKELY_FIXED
+      good_first_issue_reason: Not applicable because issue is likely fixed.
+      reason: A confirmed closing pull request has been merged with no subsequent reproduction report.
+      evidence_selectors:
+        - issue
+        - merged_pr
+    approval: approved
+
+  - rule_id: r0_reporter_confirmed_resolved
+    version: 1
+    stage: classify
+    description: Suggest LIKELY_FIXED when the original reporter explicitly confirms resolution without workaround caveats.
+    when:
+      is_incomplete_critical: false
+      has_merged_closing_pr: false
+      reporter_confirmed_resolved: true
+      has_post_merge_repro: false
+      has_workaround_only: false
+      linked_implementation_active: false
+    then:
+      status: LIKELY_FIXED
+      good_first_issue_reason: Not applicable because issue is likely fixed.
+      reason: The issue reporter explicitly confirmed that the original problem has been resolved.
+      evidence_selectors:
+        - issue
+        - confirm_comment
+    approval: approved
+
+  - rule_id: r0_contributor_versioned_fix
+    version: 1
+    stage: classify
+    description: Accept a project contributor's explicit versioned fix with a traceable project reference.
+    when:
+      is_incomplete_critical: false
+      has_merged_closing_pr: false
+      reporter_confirmed_resolved: false
+      has_contributor_fix: true
+      has_post_merge_repro: false
+      has_workaround_only: false
+      linked_implementation_active: false
+    then:
+      status: LIKELY_FIXED
+      reason: A project contributor explicitly reported a fix in a specific version and cited a related project record.
+      evidence_selectors:
+        - issue
+        - contributor_fix_comment
+    approval: approved
+
+  - rule_id: r0_active_linked_pr_valid
+    version: 1
+    stage: classify
+    description: Keep issue VALID and not a good first issue when an active Draft or Open linked PR exists.
+    when:
+      is_incomplete_critical: false
+      has_merged_closing_pr: false
+      linked_implementation_active: true
+    then:
+      status: VALID
+      good_first_issue: false
+      good_first_issue_reason: An active linked pull request is already in progress.
+      reason: An active linked pull request (Draft or Open) is already in progress and not yet merged.
+      evidence_selectors:
+        - issue
+        - active_pr
+    approval: approved
+
+  - rule_id: r0_unanswered_info_request
+    version: 2
+    stage: classify
+    description: Suggest NEEDS_INFO when a contributor requested missing details and the reporter has not replied.
+    when:
+      is_incomplete_critical: false
+      has_merged_closing_pr: false
+      reporter_confirmed_resolved: false
+      linked_implementation_active: false
+      has_contributor_fix: false
+      maintainer_requested_info: true
+      author_replied_after_info_request: false
+    then:
+      status: NEEDS_INFO
+      good_first_issue_reason: Not applicable because required diagnostic information is still missing.
+      reason: Required diagnostic details (version, logs, or reproduction steps) were requested and remain unanswered.
+      evidence_selectors:
+        - issue
+        - info_request_comment
+    approval: approved
+
+  - rule_id: r0_post_active_work_not_gfi
+    version: 1
+    stage: post_filter
+    description: Never recommend good_first_issue when an active linked implementation exists.
+    when:
+      status: VALID
+      linked_implementation_active: true
+    then:
+      good_first_issue: false
+      good_first_issue_reason: Excluded from good_first_issue because a linked implementation is already active.
+    approval: approved
+
+  - rule_id: r0_post_assigned_not_gfi
+    version: 1
+    stage: post_filter
+    description: Never recommend good_first_issue when the issue is already assigned.
+    when:
+      status: VALID
+      has_assignee: true
+      linked_implementation_active: false
+    then:
+      good_first_issue: false
+      good_first_issue_reason: Excluded from good_first_issue because the issue is already assigned.
+    approval: approved
+
+  - rule_id: r0_post_umbrella_not_gfi
+    version: 1
+    stage: post_filter
+    description: Parent umbrella issue labels cannot substitute for verifying individual subtasks.
+    when:
+      status: VALID
+      is_parent_umbrella_issue: true
+      has_assignee: false
+      linked_implementation_active: false
+    then:
+      good_first_issue: false
+      good_first_issue_reason: Excluded from good_first_issue because parent tracker issues require subtask-level verification.
+    approval: approved

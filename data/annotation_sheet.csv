@@ -1,0 +1,140 @@
+﻿"snapshot_id","issue_number","gold_status","gold_good_first_issue","annotation_reason","disputed","review_status","duplicate_group","exclude_reason","annotation_method","initial_status","initial_good_first_issue","initial_reason","ai_viewed","annotation_rule_version","decision_source","title","issue_url","cutoff_time_utc"
+"apache__hugegraph#80@20260918T000000Z","80","VALID","","用户提供了报错信息、触发语句和运行环境，有进一步排查的依据，且暂无证据表明问题已经修复。","false","draft","issue-80","","ai_assisted","VALID","","用户提供了报错信息、触发语句和运行环境，有进一步排查的依据，且暂无证据表明问题已经修复。","true","v1.2+r0.2","user_reviewed","Can't remove non-null vertex property","https://github.com/apache/hugegraph/issues/80","2026-09-18T00:00:00Z"
+"apache__hugegraph#31@20260918T000000Z","31","VALID","false","用户希望 Studio 支持账号登录，社区贡献者认可该需求，但后续只有引用记录，暂无证据表明功能已实现，且涉及身份验证和权限管理，不适合作为新人任务。","false","draft","issue-31","","ai_assisted","VALID","false","用户希望 Studio 支持账号登录，社区贡献者认可该需求，但后续只有引用记录，暂无证据表明功能已实现，且涉及身份验证和权限管理，不适合作为新人任务。","true","v1.2+r0.2","user_reviewed","hugegraph-studio后期考虑加入administration机制吗？","https://github.com/apache/hugegraph/issues/31","2026-09-18T00:00:00Z"
+"apache__hugegraph#33@20260918T000000Z","33","NEEDS_INFO","","正文为空，标题只提到数据分区。贡献者追问具体场景后，快照里仍没有作者补充。","false","draft","issue-33","","ai_assisted","VALID","","正文为空，标题只提到数据分区。贡献者追问具体场景后，快照里仍没有作者补充。","true","v1.2+r0.2","assistant_adjudicated_at_user_request","使用hugegraph如何构建数据分区？","https://github.com/apache/hugegraph/issues/33","2026-09-18T00:00:00Z"
+"apache__hugegraph#1051@20260918T000000Z","1051","","","","true","excluded","issue-1051","标题要求通过 API 自动建多张图，后续又问到 Hubble 集成和服务停止。索要日志针对后一个问题，另有评论指向重复帖 #165。","ai_assisted","dispute","","标题要求通过 API 自动建多张图，后续又问到 Hubble 集成和服务停止。索要日志针对后一个问题，另有评论指向重复帖 #165。","true","v1.2+r0.2","user_reviewed","希望能够使用api就可以实现多图创建，类似mongodb，自动创建","https://github.com/apache/hugegraph/issues/1051","2026-09-18T00:00:00Z"
+"apache__hugegraph#28@20260918T000000Z","28","NEEDS_INFO","","RocksDB 堆栈显示 hugegraph+si 表未打开。贡献者要求复现步骤，后续只有与 #122 可能相同的推测。","false","draft","issue-28","","ai_assisted","NEEDS_INFO","","RocksDB 堆栈显示 hugegraph+si 表未打开。贡献者要求复现步骤，后续只有与 #122 可能相同的推测。","true","v1.2+r0.2","user_reviewed","Table 'hugegraph+si' is not opened","https://github.com/apache/hugegraph/issues/28","2026-09-18T00:00:00Z"
+"apache__hugegraph#74@20260918T000000Z","74","VALID","false","需求明确要求同时写入顶点和边并保证原子性。PR #75 和 #2049 都已关闭且未合入。","false","draft","issue-74","","ai_assisted","VALID","false","需求明确要求同时写入顶点和边并保证原子性。PR #75 和 #2049 都已关闭且未合入。
+
+新人标记 false　要同时设计 API、事务边界和失败回滚测试。","true","v1.2+r0.2","user_reviewed","增加一个API以支持同时添加顶点和边，并是原子操作","https://github.com/apache/hugegraph/issues/74","2026-09-18T00:00:00Z"
+"apache__hugegraph#2142@20260918T000000Z","2142","VALID","false","作者明确要统计恰好 50 步且允许环的路径，在被要求提供数据后贴出了建图脚本，仍可继续验证原查询。","false","draft","issue-2142","","ai_assisted","VALID","false","作者明确要统计恰好 50 步且允许环的路径，在被要求提供数据后贴出了建图脚本，仍可继续验证原查询。","true","v1.2+r0.2","user_reviewed","[Bug] Incorrect result triggered by ""repeat(out()).times(x).count()"" or ""repeat(out()).times(x).dedup().count()""","https://github.com/apache/hugegraph/issues/2142","2026-09-18T00:00:00Z"
+"apache__hugegraph#1887@20260918T000000Z","1887","LIKELY_FIXED","","贡献者 javeme 明确表示 MySQL Statement 未关闭的问题已在 0.12 版本修复，并给出 #1626 作为依据，截点前未见仍可复现的反馈。","false","draft","issue-1887","","ai_assisted","LIKELY_FIXED","","贡献者 javeme 明确表示 MySQL Statement 未关闭的问题已在 0.12 版本修复，并给出 #1626 作为依据，截点前未见仍可复现的反馈。","true","v1.2+r0.2","user_reviewed","[Bug] 0.11.2 mysql在为后端存在Statement未关闭内存泄漏","https://github.com/apache/hugegraph/issues/1887","2026-09-18T00:00:00Z"
+"apache__hugegraph#283@20260918T000000Z","283","","","","true","excluded","issue-283","标题只说 RamCacheTest 可能失败，正文仅有截图链接，快照未保存图片中的失败信息。
+依据　issue-283","ai_assisted","dispute","","标题只说 RamCacheTest 可能失败，正文仅有截图链接，快照未保存图片中的失败信息。","true","v1.2+r0.2","user_reviewed","Run RamCacheTest may failed","https://github.com/apache/hugegraph/issues/283","2026-09-18T00:00:00Z"
+"apache__hugegraph#86@20260918T000000Z","86","VALID","","作者要求提供可开启的慢查询记录功能。评论邀请其贡献，作者只回复“好的”，没有实现或合入证据。
+
+新人标记 未知　阈值、输出位置和具体认领情况都不清楚。
+
+依据　issue-86 / comment-431010194 / comment-431733986","false","draft","issue-86","","ai_assisted","VALID","","作者要求提供可开启的慢查询记录功能。评论邀请其贡献，作者只回复“好的”，没有实现或合入证据。
+
+新人标记 未知　阈值、输出位置和具体认领情况都不清楚。
+
+依据　issue-86 / comment-431010194 / comment-431733986","true","v1.2+r0.2","user_reviewed","huge是否支持慢查询语句的标记?","https://github.com/apache/hugegraph/issues/86","2026-09-18T00:00:00Z"
+"apache__hugegraph#230@20260918T000000Z","230","","","","true","excluded","issue-230","PR #231 确实针对同时间戳下 HBase 的 delete 和 put 并已合并，但 2018-12-06 的时间线显示 Issue 又被重新打开。
+
+依据　issue-230 / pr-231 / closed 2018-11-27 / reopened 2018-12-06","ai_assisted","dispute","","PR #231 确实针对同时间戳下 HBase 的 delete 和 put 并已合并，但 2018-12-06 的时间线显示 Issue 又被重新打开。
+
+依据　issue-230 / pr-231 / closed 2018-11-27 / reopened 2018-12-06","true","v1.2+r0.2","user_reviewed","Avoid Hbase delete() masking put() with same timestamp","https://github.com/apache/hugegraph/issues/230","2026-09-18T00:00:00Z"
+"apache__hugegraph#201@20260918T000000Z","201","VALID","false","作者明确要求顶点读改写具有原子性，给出了初值 100、两个线程各加 100、最终得到 300 的验收例子。
+
+新人标记 false　涉及并发控制、事务语义和竞争条件验证。
+
+依据　issue-201","false","draft","issue-201","","ai_assisted","VALID","false","作者明确要求顶点读改写具有原子性，给出了初值 100、两个线程各加 100、最终得到 300 的验收例子。
+
+新人标记 false　涉及并发控制、事务语义和竞争条件验证。
+
+依据　issue-201","true","v1.2+r0.2","user_reviewed","implements atomic vertex Read-Modify-Write","https://github.com/apache/hugegraph/issues/201","2026-09-18T00:00:00Z"
+"apache__hugegraph#236@20260918T000000Z","236","","","","true","excluded","issue-236","标题说明 HBase 结构测试删除 IndexLabel 时 base label 可能为空，具体异常只通过外部截图提供。
+
+依据　issue-236","ai_assisted","dispute","","标题说明 HBase 结构测试删除 IndexLabel 时 base label 可能为空，具体异常只通过外部截图提供。
+
+依据　issue-236","true","v1.2+r0.2","user_reviewed","base label may be null when remove indexlabel in hbase tinkerpop structure test","https://github.com/apache/hugegraph/issues/236","2026-09-18T00:00:00Z"
+"apache__hugegraph#214@20260918T000000Z","214","VALID","false","需求给出 high、medium、low 三种属性优先级和查询时的返回选项。评论提到 #183，未提供实际实现。
+
+新人标记 false　属性元数据和查询返回行为都要调整，需要跨层验证。
+
+依据　issue-214 / comment-440917038","false","draft","issue-214","","ai_assisted","VALID","false","需求给出 high、medium、low 三种属性优先级和查询时的返回选项。评论提到 #183，未提供实际实现。
+
+新人标记 false　属性元数据和查询返回行为都要调整，需要跨层验证。
+
+依据　issue-214 / comment-440917038","true","v1.2+r0.2","user_reviewed","Support for multiple priority of vertex property","https://github.com/apache/hugegraph/issues/214","2026-09-18T00:00:00Z"
+"apache__hugegraph#57@20260918T000000Z","57","NEEDS_INFO","","已知 CassandraStore.open() 报旧 SessionPool 未关闭，快照没有触发竞争的调用顺序或并发条件。
+
+依据　issue-57","false","draft","issue-57","","ai_assisted","NEEDS_INFO","","已知 CassandraStore.open() 报旧 SessionPool 未关闭，快照没有触发竞争的调用顺序或并发条件。
+
+依据　issue-57","true","v1.2+r0.2","user_reviewed","There is a race condition when opening the Cassandra backend","https://github.com/apache/hugegraph/issues/57","2026-09-18T00:00:00Z"
+"apache__hugegraph#444@20260918T000000Z","444","VALID","false","标题明确提出无向边支持，足以登记一个功能需求。没有关联实现或完成说明。
+
+新人标记 false　无向边可能影响建模、写入和遍历语义，当前没有拆分出小任务。
+
+依据　issue-444","false","draft","issue-444","","ai_assisted","VALID","false","标题明确提出无向边支持，足以登记一个功能需求。没有关联实现或完成说明。
+
+新人标记 false　无向边可能影响建模、写入和遍历语义，当前没有拆分出小任务。
+
+依据　issue-444","true","v1.2+r0.2","user_reviewed","Support for non-directional edges","https://github.com/apache/hugegraph/issues/444","2026-09-18T00:00:00Z"
+"apache__hugegraph#700@20260918T000000Z","700","NEEDS_INFO","","不同任务分别出现未定义的边标签、仍有待提交变更及断言异常。只有日志，无法还原删除操作的先后关系。
+
+依据　issue-700","false","draft","issue-700","","ai_assisted","NEEDS_INFO","","不同任务分别出现未定义的边标签、仍有待提交变更及断言异常。只有日志，无法还原删除操作的先后关系。
+
+依据　issue-700","true","v1.2+r0.2","user_reviewed","There are still changes to commit","https://github.com/apache/hugegraph/issues/700","2026-09-18T00:00:00Z"
+"apache__hugegraph#445@20260918T000000Z","445","LIKELY_FIXED","","已合入的 PR #1036 标题直接说明服务支持 HTTPS，正文明确写明实现 #445，与原始标题相符。
+
+依据　issue-445 / pr-1036","false","draft","issue-445","","ai_assisted","LIKELY_FIXED","","已合入的 PR #1036 标题直接说明服务支持 HTTPS，正文明确写明实现 #445，与原始标题相符。
+
+依据　issue-445 / pr-1036","true","v1.2+r0.2","user_reviewed","Support https protocol","https://github.com/apache/hugegraph/issues/445","2026-09-18T00:00:00Z"
+"apache__hugegraph#319@20260918T000000Z","319","","","","true","excluded","issue-319","正文只有两张截图链接。贡献者的回复表示似乎修复了并请对方核实，快照没有复测确认或对应的合入记录。
+
+依据　issue-319 / comment-542048892","ai_assisted","dispute","","正文只有两张截图链接。贡献者的回复表示似乎修复了并请对方核实，快照没有复测确认或对应的合入记录。
+
+依据　issue-319 / comment-542048892","true","v1.2+r0.2","user_reviewed","Unable to find task based on status","https://github.com/apache/hugegraph/issues/319","2026-09-18T00:00:00Z"
+"apache__hugegraph#446@20260918T000000Z","446","NEEDS_INFO","","标题只写了 Support snapshot，正文为空，无法判断快照针对哪个对象，也没有说明如何验收。
+
+依据　issue-446","false","draft","issue-446","","ai_assisted","NEEDS_INFO","","标题只写了 Support snapshot，正文为空，无法判断快照针对哪个对象，也没有说明如何验收。
+
+依据　issue-446","true","v1.2+r0.2","user_reviewed","Support snapshot","https://github.com/apache/hugegraph/issues/446","2026-09-18T00:00:00Z"
+"apache__hugegraph#807@20260918T000000Z","807","NEEDS_INFO","","帖子给出了 lambda filter 后接 ~page 的查询，但未列出实际输出、期望页内容或异常。
+
+依据　issue-807","false","draft","issue-807","","ai_assisted","NEEDS_INFO","","帖子给出了 lambda filter 后接 ~page 的查询，但未列出实际输出、期望页内容或异常。
+
+依据　issue-807","true","v1.2+r0.2","user_reviewed","unexpected behavior with has(page) following lambda filter","https://github.com/apache/hugegraph/issues/807","2026-09-18T00:00:00Z"
+"apache__hugegraph#447@20260918T000000Z","447","VALID","false","需求针对 Vertex Label 继承。合入的 PR #2662 实现的是 EdgeLabel 父子关系，关联记录无法证明顶点标签已经支持继承。
+
+新人标记 false　标签继承会影响 Schema 约束和查询语义，缺少独立小任务。
+
+依据　issue-447 / pr-2662","false","draft","issue-447","","ai_assisted","VALID","false","需求针对 Vertex Label 继承。合入的 PR #2662 实现的是 EdgeLabel 父子关系，关联记录无法证明顶点标签已经支持继承。
+
+新人标记 false　标签继承会影响 Schema 约束和查询语义，缺少独立小任务。
+
+依据　issue-447 / pr-2662","true","v1.2+r0.2","user_reviewed","Support Vertex Label inheritance","https://github.com/apache/hugegraph/issues/447","2026-09-18T00:00:00Z"
+"apache__hugegraph#979@20260918T000000Z","979","","","","true","excluded","issue-979","标题指出 REST 查询后事务没有关闭，复现步骤只有外部截图链接，快照无法确认请求和事务检测方法。
+
+依据　issue-979","ai_assisted","dispute","","标题指出 REST 查询后事务没有关闭，复现步骤只有外部截图链接，快照无法确认请求和事务检测方法。
+
+依据　issue-979","true","v1.2+r0.2","user_reviewed","Not close transaction in RESTful API query","https://github.com/apache/hugegraph/issues/979","2026-09-18T00:00:00Z"
+"apache__hugegraph#3466@20261213T162238Z","3466","LIKELY_FIXED","","PR #3468 在截点当秒标记为合入，明确关联 #3466，改用哈希存储并给出稀疏 ID 低内存用例的前后结果。
+
+依据　issue-3466 / comment-7618559446 / pr-3468","false","draft","issue-3466","","ai_assisted","LIKELY_FIXED","","PR #3468 在截点当秒标记为合入，明确关联 #3466，改用哈希存储并给出稀疏 ID 低内存用例的前后结果。
+
+依据　issue-3466 / comment-7618559446 / pr-3468","true","v1.2+r0.2","user_reviewed","Avoid sparse-ID memory amplification in shortest-path records","https://github.com/apache/hugegraph/issues/3466","2026-12-13T16:22:38Z"
+"apache__hugegraph#3503@20261213T161959Z","3503","LIKELY_FIXED","","PR #3560 已合入，作者明确说明 master 分支已修复不连通节点查询下 count(*) 返回顶点而非计数的问题，并添加了对应回归测试，虽未见实际运行结果，但已有较充分的修复依据。","false","draft","issue-3503","","ai_assisted","dispute","","PR #3560 说明 master 已修复不连通模式下的 count(*)，并添加对应测试。记录只显示测试编译通过，未见对应实现的合入依据或该 REST 用例运行结果。
+
+依据　issue-3503 / pr-3560","true","v1.2+r0.2","user_reviewed","[Bug] count(*) after multiple disconnected node patterns returns vertices instead of a count","https://github.com/apache/hugegraph/issues/3503","2026-12-13T16:19:59Z"
+"apache__hugegraph#3500@20261213T161958Z","3500","LIKELY_FIXED","","PR #3560 已合入，作者明确说明 master 分支已修复整数与空值混合排序异常，并添加了对应的回归测试，虽未见实际运行结果，但已有较充分的修复依据。","false","draft","issue-3500","","ai_assisted","LIKELY_FIXED","","PR #3560 已合入，作者明确说明 master 分支已修复整数与空值混合排序异常，并添加了对应的回归测试，虽未见实际运行结果，但已有较充分的修复依据。","true","v1.2+r0.2","user_reviewed","[Bug] ORDER BY on an integer-or-null property raises ClassCastException in 1.7.0","https://github.com/apache/hugegraph/issues/3500","2026-12-13T16:19:58Z"
+"apache__hugegraph#3487@20261208T192552Z","3487","LIKELY_FIXED","","PR #3488 在截点当秒已合入，直接修正关闭认证时的加载身份取值，并报告了对应的 ThreadLocal 回归测试通过。
+
+依据　issue-3487 / pr-3488","false","draft","issue-3487","","ai_assisted","LIKELY_FIXED","","PR #3488 在截点当秒已合入，直接修正关闭认证时的加载身份取值，并报告了对应的 ThreadLocal 回归测试通过。
+
+依据　issue-3487 / pr-3488","true","v1.2+r0.2","user_reviewed","[Bug] Loader cannot release its LOADING owner on a fresh server with auth disabled (409, graph stays in LOADING)","https://github.com/apache/hugegraph/issues/3487","2026-12-08T19:25:52Z"
+"apache__hugegraph#3225@20261124T210654Z","3225","VALID","false","截至截点 PR #3375 状态仍是 OPEN，作者正在按维护者要求修改 serializer 的选择方式。机器人提醒不代表实现已合入。
+
+新人标记 false　已有活跃实现 PR，作者也已提交代码。
+
+依据　issue-3225 / comment-6275311553 / comment-6279371828 / pr-3375","false","draft","issue-3225","","ai_assisted","VALID","false","截至截点 PR #3375 状态仍是 OPEN，作者正在按维护者要求修改 serializer 的选择方式。机器人提醒不代表实现已合入。
+
+新人标记 false　已有活跃实现 PR，作者也已提交代码。
+
+依据　issue-3225 / comment-6275311553 / comment-6279371828 / pr-3375","true","v1.2+r0.2","user_reviewed","[Bug] HStore accepts writes with the default serializer=text and then fails every read with BufferUnderflowException; the backend should require serializer=binary","https://github.com/apache/hugegraph/issues/3225","2026-11-24T21:06:54Z"
+"apache__hugegraph#3235@20261119T114750Z","3235","VALID","false","PR #3481 已合入并改善缓存同步，但其 TODO 仍记录丢失追加和索引漏写，原帖也列举了这两种现象。#3376、#3383 仍在推进。
+
+新人标记 false　存在活跃关联 PR，且涉及多节点一致性和多个子问题。
+
+依据　issue-3235 / pr-3481 / pr-3376 / pr-3383","false","draft","issue-3235","","ai_assisted","VALID","false","PR #3481 已合入并改善缓存同步，但其 TODO 仍记录丢失追加和索引漏写，原帖也列举了这两种现象。#3376、#3383 仍在推进。
+
+新人标记 false　存在活跃关联 PR，且涉及多节点一致性和多个子问题。
+
+依据　issue-3235 / pr-3481 / pr-3376 / pr-3383","true","v1.2+r0.2","user_reviewed","[Bug] Stale schema caches on HStore Servers: updates stay invisible, appends get overwritten, new indexes miss data","https://github.com/apache/hugegraph/issues/3235","2026-11-19T11:47:50Z"
+"apache__hugegraph#2216@20261119T082008Z","2216","LIKELY_FIXED","","PR #3483 已在截点前合入，明确针对 #2216 的 barrier 前后 range 被错误合并，说明同一回归用例修复前失败、修复后通过。
+
+依据　issue-2216 / pr-3483","false","draft","issue-2216","","ai_assisted","LIKELY_FIXED","","PR #3483 已在截点前合入，明确针对 #2216 的 barrier 前后 range 被错误合并，说明同一回归用例修复前失败、修复后通过。
+
+依据　issue-2216 / pr-3483","true","v1.2+r0.2","user_reviewed","Incorrectly range vertices/edges with barrier","https://github.com/apache/hugegraph/issues/2216","2026-11-19T08:20:08Z"

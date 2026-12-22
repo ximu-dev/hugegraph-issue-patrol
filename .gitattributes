@@ -1,0 +1,2 @@
+data/*.jsonl -text
+data/*.csv -text

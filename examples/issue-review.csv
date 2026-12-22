@@ -1,0 +1,31 @@
+﻿issue_number,sample_source,cutoff_utc,reference,counted,good_first_issue,group_A,result,rule_id,rule_evidence,review_evidence,audit_note_zh
+80,backlog,2026-09-18T00:00:00Z,VALID,true,,ABSTAIN,abstained,no_rule_match_abstain,issue-80,issue-80,版本、后端、报错和触发语句足以让维护者开始排查。未在新版复测，结论限于继续核实。
+31,backlog,2026-09-18T00:00:00Z,VALID,true,false,ABSTAIN,abstained,no_rule_match_abstain,issue-31,issue-31 | comment-417264416,Studio 登录需求清楚。贡献者认可用户管理的价值，后续引用没有给出完成记录。
+33,backlog,2026-09-18T00:00:00Z,NEEDS_INFO,true,,ABSTAIN,abstained,no_rule_match_abstain,issue-33,issue-33 | comment-428486662,唯一修改。正文为空，zhoney 已请作者详细描述问题，截点前没有补充。先问清分区场景，认领状态不改变这一步。
+1051,backlog,2026-09-18T00:00:00Z,disputed,false,,NEEDS_INFO,excluded,r0_unanswered_info_request,issue-1051 | comment-650720256,issue-1051 | comment-648545431 | comment-650720256 | comment-650720301,同一帖混有自动建图、Hubble 和服务停止。索取日志针对服务停止，不能用它判断最初的建图需求。先核对 #165。
+28,backlog,2026-09-18T00:00:00Z,NEEDS_INFO,true,,NEEDS_INFO,correct,r0_unanswered_info_request,issue-28 | comment-415400177,issue-28 | comment-415400177 | comment-434294762,有堆栈，仍缺打开表之前的复现步骤。对 #122 的推测不足以归为重复。
+74,backlog,2026-09-18T00:00:00Z,VALID,true,false,ABSTAIN,abstained,no_rule_match_abstain,issue-74,issue-74 | pr-75 | pr-2049,两条实现 PR 都关闭且未合入。顶点与边一起写入的原子性要求明确。
+2142,backlog,2026-09-18T00:00:00Z,VALID,true,false,ABSTAIN,abstained,no_rule_match_abstain,issue-2142,issue-2142 | comment-1474868133 | comment-1474900707 | comment-1477938947,作者后续补充了数据和路径要求。忽略环或改变路径长度的写法无法验证原问题。
+1887,backlog,2026-09-18T00:00:00Z,LIKELY_FIXED,true,,LIKELY_FIXED,correct,r0_contributor_versioned_fix,issue-1887 | comment-1132618364,issue-1887 | comment-1132618364,贡献者给出 0.12 和 #1626，且明确说明已修复。此条用于调整 r0.2，只可用于开发演示。
+283,backlog,2026-09-18T00:00:00Z,disputed,false,,ABSTAIN,excluded,no_rule_match_abstain,issue-283,issue-283,本地没有截图内容，无法知道作者是否已提供失败断言。先核对附件。
+86,backlog,2026-09-18T00:00:00Z,VALID,true,,ABSTAIN,abstained,no_rule_match_abstain,issue-86,issue-86 | comment-431010194 | comment-431733986,作者要求可开启慢查询记录。评论中的“好的”没有给出实现结果，任务粒度也不清楚。
+230,backlog,2026-09-18T00:00:00Z,disputed,false,,ABSTAIN,excluded,no_rule_match_abstain,issue-230,issue-230 | pr-231 | reopened 2018-12-06,PR #231 合入后，Issue 在 2018-12-06 重新打开。先查重开原因，不能直接认定已复现或已修复。
+201,backlog,2026-09-18T00:00:00Z,VALID,true,false,ABSTAIN,abstained,no_rule_match_abstain,issue-201,issue-201,初值 100、两个线程各加 100、结果 300，验收目标清楚。并发读改写涉及事务语义。
+236,backlog,2026-09-18T00:00:00Z,disputed,false,,ABSTAIN,excluded,no_rule_match_abstain,issue-236,issue-236,标题说明了删除索引标签的场景，但本地看不到截图中的异常详情。缺附件与作者未提供材料是两种情况。
+214,backlog,2026-09-18T00:00:00Z,VALID,true,false,ABSTAIN,abstained,no_rule_match_abstain,issue-214,issue-214 | comment-440917038,三档属性优先级和返回范围均有定义。#183 只是相关讨论。
+57,backlog,2026-09-18T00:00:00Z,NEEDS_INFO,true,,ABSTAIN,abstained,no_rule_match_abstain,issue-57,issue-57,旧连接池未关闭的错误明确，仍缺触发并发问题的调用顺序与线程条件。
+444,backlog,2026-09-18T00:00:00Z,VALID,true,false,ABSTAIN,abstained,no_rule_match_abstain,issue-444,issue-444,“支持无向边”可确定需求对象。其实现涉及写入和遍历，未拆出新人可独立验收的任务。
+700,backlog,2026-09-18T00:00:00Z,NEEDS_INFO,true,,ABSTAIN,abstained,no_rule_match_abstain,issue-700,issue-700,多个删除任务分别报错。缺少触发顺序与并发条件，无法据此重建过程。
+445,backlog,2026-09-18T00:00:00Z,LIKELY_FIXED,true,,ABSTAIN,abstained,no_rule_match_abstain,issue-445,issue-445 | pr-1036,PR #1036 明确写明 implement #445，已合入且与服务端 HTTPS 需求相符。A 组没有识别这条表述。
+319,backlog,2026-09-18T00:00:00Z,disputed,false,,ABSTAIN,excluded,no_rule_match_abstain,issue-319,issue-319 | comment-542048892,贡献者只说似乎已修复并请求核实，未说明具体版本。快照中也没有截图内容或复测结论。
+446,backlog,2026-09-18T00:00:00Z,NEEDS_INFO,true,,ABSTAIN,abstained,no_rule_match_abstain,issue-446,issue-446,只有“支持快照”。需要说明快照对象以及是否要求恢复，才能确定任务范围。
+807,backlog,2026-09-18T00:00:00Z,NEEDS_INFO,true,,ABSTAIN,abstained,no_rule_match_abstain,issue-807,issue-807,给出了查询表达式，缺少期望分页结果和实际输出。先请作者补齐两者。
+447,backlog,2026-09-18T00:00:00Z,VALID,true,false,ABSTAIN,abstained,no_rule_match_abstain,issue-447,issue-447 | pr-2662,PR #2662 处理边标签的父子关系。原需求是顶点标签继承，不能据此认定已覆盖。
+979,backlog,2026-09-18T00:00:00Z,disputed,false,,ABSTAIN,excluded,no_rule_match_abstain,issue-979,issue-979,复现步骤存在于未保存的外部图片中。先找回附件，再判断是否需要作者补材料。
+3466,pre_close,2026-12-13T16:22:38Z,LIKELY_FIXED,true,,LIKELY_FIXED,correct,r0_merged_closing_pr,issue-3466 | pr-3468,issue-3466 | comment-7618559446 | pr-3468,PR #3468 在截点当秒合入，改用哈希存储并记录稀疏 ID 低内存用例的前后表现。
+3503,pre_close,2026-12-13T16:19:59Z,LIKELY_FIXED,true,,LIKELY_FIXED,correct,r0_merged_closing_pr,issue-3503 | pr-3560,issue-3503 | pr-3560,PR #3560 明确说明 master 已返回正确计数，写明 Fixes #3503 并补充两种查询的回归用例。只见编译记录。
+3500,pre_close,2026-12-13T16:19:58Z,LIKELY_FIXED,true,,LIKELY_FIXED,correct,r0_merged_closing_pr,issue-3500 | pr-3560,issue-3500 | pr-3560 | comment-7370846388,PR #3560 明确说明 master 已能对整数与空值排序，写明 Fixes #3500 并补充升降序用例。只见编译记录。
+3487,pre_close,2026-12-08T19:25:52Z,LIKELY_FIXED,true,,LIKELY_FIXED,correct,r0_merged_closing_pr,issue-3487 | pr-3488,issue-3487 | pr-3488,PR #3488 在截点当秒合入，修复关闭认证后的加载身份问题，并记录相应测试通过。
+3225,pre_close,2026-11-24T21:06:54Z,VALID,true,false,VALID,correct,r0_active_linked_pr_valid+r0_post_active_work_not_gfi,issue-3225 | pr-3375,issue-3225 | comment-6275311553 | comment-6279371828 | pr-3375,PR #3375 仍处于 OPEN，原作者已提交实现。应继续跟进，不再推荐新人认领。
+3235,pre_close,2026-11-19T11:47:50Z,VALID,true,false,ABSTAIN,abstained,no_rule_match_abstain,issue-3235,issue-3235 | pr-3481 | pr-3376 | pr-3383,PR #3481 解决了部分同步问题，仍记录丢失追加与索引漏写风险，另有活跃 PR。
+2216,pre_close,2026-11-19T08:20:08Z,LIKELY_FIXED,true,,LIKELY_FIXED,correct,r0_merged_closing_pr,issue-2216 | pr-3483,issue-2216 | pr-3483,PR #3483 已合入，直接处理 barrier 前后的 range 合并问题，并报告同一测试修复前失败、修复后通过。

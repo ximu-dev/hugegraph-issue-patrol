@@ -1,0 +1,84 @@
+﻿issue,cohort,title,reference,A,B,B_result,reference_newcomer,B_newcomer,B_source,B_evidence,B_reason,reference_note,rule,model_calls,total_tokens,snapshot_id
+80,stale,Can't remove non-null vertex property,VALID,ABSTAIN,VALID,correct,,true,llm,issue-80,"The issue reports a clear, reproducible bug where removing a nullable vertex property fails with a non-null property error, with no linked fix or resolution evidence.",用户提供了报错信息、触发语句和运行环境，有进一步排查的依据，且暂无证据表明问题已经修复。,,1,1161,apache__hugegraph#80@20260918T000000Z
+31,stale,hugegraph-studio后期考虑加入administration机制吗？,VALID,ABSTAIN,VALID,correct,false,false,llm,issue-31 / comment-417264416,"The request for an administration/login mechanism in hugegraph-studio was acknowledged as a desirable future feature by a contributor, with no implementation or resolution evidence.",用户希望 Studio 支持账号登录，社区贡献者认可该需求，但后续只有引用记录，暂无证据表明功能已实现，且涉及身份验证和权限管理，不适合作为新人任务。,,1,1165,apache__hugegraph#31@20260918T000000Z
+33,stale,使用hugegraph如何构建数据分区？,NEEDS_INFO,ABSTAIN,NEEDS_INFO,correct,,,llm,issue-33 / comment-428486662,"The issue is a vague question about data partitioning, and the contributor's request for a detailed description of the problem remains unanswered.",正文为空，标题只提到数据分区。贡献者追问具体场景后，快照里仍没有作者补充。,,1,1038,apache__hugegraph#33@20260918T000000Z
+1051,stale,希望能够使用api就可以实现多图创建，类似mongodb，自动创建,,NEEDS_INFO,NEEDS_INFO,excluded,,,rule,issue-1051 / comment-650720256,"Required diagnostic details (version, logs, or reproduction steps) were requested and remain unanswered.",标题要求通过 API 自动建多张图，后续又问到 Hubble 集成和服务停止。索要日志针对后一个问题，另有评论指向重复帖 #165。,r0_unanswered_info_request,0,0,apache__hugegraph#1051@20260918T000000Z
+28,stale,Table 'hugegraph+si' is not opened,NEEDS_INFO,NEEDS_INFO,NEEDS_INFO,correct,,,rule,issue-28 / comment-415400177,"Required diagnostic details (version, logs, or reproduction steps) were requested and remain unanswered.",RocksDB 堆栈显示 hugegraph+si 表未打开。贡献者要求复现步骤，后续只有与 #122 可能相同的推测。,r0_unanswered_info_request,0,0,apache__hugegraph#28@20260918T000000Z
+74,stale,增加一个API以支持同时添加顶点和边，并是原子操作,VALID,ABSTAIN,VALID,correct,false,false,llm,issue-74 / pr-75 / pr-2049,"The feature request for an atomic API to add vertices and edges together remains unresolved, as both linked PRs (#75 and #2049) were closed unmerged with no confirming comments.",需求明确要求同时写入顶点和边并保证原子性。PR #75 和 #2049 都已关闭且未合入。,,1,1131,apache__hugegraph#74@20260918T000000Z
+2142,stale,"[Bug] Incorrect result triggered by ""repeat(out()).times(x).count()"" or ""repeat(out()).times(x).dedup().count()""",VALID,ABSTAIN,NEEDS_INFO,incorrect,false,,llm,comment-1474900707 / comment-1477938947,"The reporter was asked to provide sample data to reproduce the issue and only promised to reduce it to a simpler case, so a minimal reproducible dataset is still missing.",作者明确要统计恰好 50 步且允许环的路径，在被要求提供数据后贴出了建图脚本，仍可继续验证原查询。,,1,3410,apache__hugegraph#2142@20260918T000000Z
+1887,stale,[Bug] 0.11.2 mysql在为后端存在Statement未关闭内存泄漏,LIKELY_FIXED,LIKELY_FIXED,LIKELY_FIXED,correct,,,rule,issue-1887 / comment-1132618364,A project contributor explicitly reported a fix in a specific version and cited a related project record.,贡献者 javeme 明确表示 MySQL Statement 未关闭的问题已在 0.12 版本修复，并给出 #1626 作为依据，截点前未见仍可复现的反馈。,r0_contributor_versioned_fix,0,0,apache__hugegraph#1887@20260918T000000Z
+283,stale,Run RamCacheTest may failed,,ABSTAIN,NEEDS_INFO,excluded,,,llm,issue-283,"The issue only contains a screenshot with no reproduction steps, logs, or version details, and no follow-up comments provide the missing diagnostic information.","标题只说 RamCacheTest 可能失败，正文仅有截图链接，快照未保存图片中的失败信息。
+依据　issue-283",,1,990,apache__hugegraph#283@20260918T000000Z
+86,stale,huge是否支持慢查询语句的标记?,VALID,ABSTAIN,VALID,correct,,true,llm,issue-86 / comment-431010194 / comment-431733986,"The issue requests a new slow-query logging feature similar to MySQL, with no linked PR or resolution evidence, and the scope is clear and verifiable.","作者要求提供可开启的慢查询记录功能。评论邀请其贡献，作者只回复“好的”，没有实现或合入证据。
+
+新人标记 未知　阈值、输出位置和具体认领情况都不清楚。
+
+依据　issue-86 / comment-431010194 / comment-431733986",,1,1329,apache__hugegraph#86@20260918T000000Z
+230,stale,Avoid Hbase delete() masking put() with same timestamp,,ABSTAIN,LIKELY_FIXED,excluded,,,llm,issue-230 / pr-231,"Linked PR #231, titled to fix this exact HBase delete/put timestamp masking issue, was merged the day after the report.","PR #231 确实针对同时间戳下 HBase 的 delete 和 put 并已合并，但 2018-12-06 的时间线显示 Issue 又被重新打开。
+
+依据　issue-230 / pr-231 / closed 2018-11-27 / reopened 2018-12-06",,1,1121,apache__hugegraph#230@20260918T000000Z
+201,stale,implements atomic vertex Read-Modify-Write,VALID,ABSTAIN,VALID,correct,false,false,llm,issue-201,"The issue requests a new atomic vertex read-modify-write feature with a clear example, and there is no linked PR or resolution evidence, though it is a substantial concurrency feature not suited to newcomers.","作者明确要求顶点读改写具有原子性，给出了初值 100、两个线程各加 100、最终得到 300 的验收例子。
+
+新人标记 false　涉及并发控制、事务语义和竞争条件验证。
+
+依据　issue-201",,1,1106,apache__hugegraph#201@20260918T000000Z
+236,stale,base label may be null when remove indexlabel in hbase tinkerpop structure test,,ABSTAIN,NEEDS_INFO,excluded,,,llm,issue-236,"The report only contains a screenshot link with no reproduction steps, logs, or version details, and no follow-up comments provide the missing diagnostic information.","标题说明 HBase 结构测试删除 IndexLabel 时 base label 可能为空，具体异常只通过外部截图提供。
+
+依据　issue-236",,1,1013,apache__hugegraph#236@20260918T000000Z
+214,stale,Support for multiple priority of vertex property,VALID,ABSTAIN,VALID,correct,false,false,llm,issue-214 / comment-440917038,"The issue is a clear, unresolved feature request for priority-level vertex property support with no linked PR or fix evidence, and it is a substantial design change not suited for newcomers.","需求给出 high、medium、low 三种属性优先级和查询时的返回选项。评论提到 #183，未提供实际实现。
+
+新人标记 false　属性元数据和查询返回行为都要调整，需要跨层验证。
+
+依据　issue-214 / comment-440917038",,1,1108,apache__hugegraph#214@20260918T000000Z
+57,stale,There is a race condition when opening the Cassandra backend,NEEDS_INFO,ABSTAIN,VALID,incorrect,,false,llm,issue-57,"The issue reports an unresolved race condition in CassandraStore.open() with no linked fix or resolution evidence, and it requires deep concurrency knowledge of the Cassandra backend, making it unsuitable for newcomers.","已知 CassandraStore.open() 报旧 SessionPool 未关闭，快照没有触发竞争的调用顺序或并发条件。
+
+依据　issue-57",,1,991,apache__hugegraph#57@20260918T000000Z
+444,stale,Support for non-directional edges,VALID,ABSTAIN,VALID,correct,false,false,llm,issue-444,"The issue requests a substantial new feature (support for non-directional edges) with no linked PR or resolution evidence, and it is too broad for a newcomer.","标题明确提出无向边支持，足以登记一个功能需求。没有关联实现或完成说明。
+
+新人标记 false　无向边可能影响建模、写入和遍历语义，当前没有拆分出小任务。
+
+依据　issue-444",,1,956,apache__hugegraph#444@20260918T000000Z
+700,stale,There are still changes to commit,NEEDS_INFO,ABSTAIN,VALID,incorrect,,false,llm,issue-700,"The issue reports an unresolved bug where removing a vertex label fails with 'Undefined edge label with id: 7' during edge query, with no linked fix or resolution evidence.","不同任务分别出现未定义的边标签、仍有待提交变更及断言异常。只有日志，无法还原删除操作的先后关系。
+
+依据　issue-700",,1,1963,apache__hugegraph#700@20260918T000000Z
+445,stale,Support https protocol,LIKELY_FIXED,ABSTAIN,LIKELY_FIXED,correct,,,llm,issue-445 / pr-1036,Merged PR #1036 ('service support https access') directly implements the requested HTTPS protocol support.,"已合入的 PR #1036 标题直接说明服务支持 HTTPS，正文明确写明实现 #445，与原始标题相符。
+
+依据　issue-445 / pr-1036",,1,1025,apache__hugegraph#445@20260918T000000Z
+319,stale,Unable to find task based on status,,ABSTAIN,ABSTAIN,excluded,,,llm,issue-319 / comment-542048892,"The only follow-up is a tentative contributor remark ('seems it has been fixed, please check it') with no confirmed resolution, no linked merged fix, and no specific fixed version, so the evidence is insufficient to classify.","正文只有两张截图链接。贡献者的回复表示似乎修复了并请对方核实，快照没有复测确认或对应的合入记录。
+
+依据　issue-319 / comment-542048892",,1,1150,apache__hugegraph#319@20260918T000000Z
+446,stale,Support snapshot,NEEDS_INFO,ABSTAIN,ABSTAIN,abstain,,,llm,issue-446,"The issue body is empty and there are no comments or linked PRs, so the requested snapshot feature scope cannot be determined.","标题只写了 Support snapshot，正文为空，无法判断快照针对哪个对象，也没有说明如何验收。
+
+依据　issue-446",,1,947,apache__hugegraph#446@20260918T000000Z
+807,stale,unexpected behavior with has(page) following lambda filter,NEEDS_INFO,ABSTAIN,NEEDS_INFO,correct,,,llm,issue-807,"The report only shows a Gremlin query with no description of the unexpected behavior, expected result, version, or logs, so the bug cannot be diagnosed.","帖子给出了 lambda filter 后接 ~page 的查询，但未列出实际输出、期望页内容或异常。
+
+依据　issue-807",,1,990,apache__hugegraph#807@20260918T000000Z
+447,stale,Support Vertex Label inheritance,VALID,ABSTAIN,ABSTAIN,abstain,false,,llm,issue-447 / pr-2662,"The only linked merged PR (#2662) addresses EdgeLabel parent/child types rather than the requested Vertex Label inheritance, and no comment confirms a fix for this issue.","需求针对 Vertex Label 继承。合入的 PR #2662 实现的是 EdgeLabel 父子关系，关联记录无法证明顶点标签已经支持继承。
+
+新人标记 false　标签继承会影响 Schema 约束和查询语义，缺少独立小任务。
+
+依据　issue-447 / pr-2662",,1,1131,apache__hugegraph#447@20260918T000000Z
+979,stale,Not close transaction in RESTful API query,,ABSTAIN,NEEDS_INFO,excluded,,,llm,issue-979,"The issue only contains a screenshot link with no textual reproduction steps, logs, or version details, so the transaction leak cannot be diagnosed.","标题指出 REST 查询后事务没有关闭，复现步骤只有外部截图链接，快照无法确认请求和事务检测方法。
+
+依据　issue-979",,1,1014,apache__hugegraph#979@20260918T000000Z
+3466,pre_close,Avoid sparse-ID memory amplification in shortest-path records,LIKELY_FIXED,LIKELY_FIXED,LIKELY_FIXED,correct,,,rule,issue-3466 / pr-3468,A confirmed closing pull request has been merged with no subsequent reproduction report.,"PR #3468 在截点当秒标记为合入，明确关联 #3466，改用哈希存储并给出稀疏 ID 低内存用例的前后结果。
+
+依据　issue-3466 / comment-7618559446 / pr-3468",r0_merged_closing_pr,0,0,apache__hugegraph#3466@20261213T162238Z
+3503,pre_close,[Bug] count(*) after multiple disconnected node patterns returns vertices instead of a count,LIKELY_FIXED,LIKELY_FIXED,LIKELY_FIXED,correct,,,rule,issue-3503 / pr-3560,A confirmed closing pull request has been merged with no subsequent reproduction report.,PR #3560 已合入，作者明确说明 master 分支已修复不连通节点查询下 count(*) 返回顶点而非计数的问题，并添加了对应回归测试，虽未见实际运行结果，但已有较充分的修复依据。,r0_merged_closing_pr,0,0,apache__hugegraph#3503@20261213T161959Z
+3500,pre_close,[Bug] ORDER BY on an integer-or-null property raises ClassCastException in 1.7.0,LIKELY_FIXED,LIKELY_FIXED,LIKELY_FIXED,correct,,,rule,issue-3500 / pr-3560,A confirmed closing pull request has been merged with no subsequent reproduction report.,PR #3560 已合入，作者明确说明 master 分支已修复整数与空值混合排序异常，并添加了对应的回归测试，虽未见实际运行结果，但已有较充分的修复依据。,r0_merged_closing_pr,0,0,apache__hugegraph#3500@20261213T161958Z
+3487,pre_close,"[Bug] Loader cannot release its LOADING owner on a fresh server with auth disabled (409, graph stays in LOADING)",LIKELY_FIXED,LIKELY_FIXED,LIKELY_FIXED,correct,,,rule,issue-3487 / pr-3488,A confirmed closing pull request has been merged with no subsequent reproduction report.,"PR #3488 在截点当秒已合入，直接修正关闭认证时的加载身份取值，并报告了对应的 ThreadLocal 回归测试通过。
+
+依据　issue-3487 / pr-3488",r0_merged_closing_pr,0,0,apache__hugegraph#3487@20261208T192552Z
+3225,pre_close,[Bug] HStore accepts writes with the default serializer=text and then fails every read with BufferUnderflowException; the backend should require serializer=binary,VALID,VALID,VALID,correct,false,false,rule,issue-3225 / pr-3375,An active linked pull request (Draft or Open) is already in progress and not yet merged.,"截至截点 PR #3375 状态仍是 OPEN，作者正在按维护者要求修改 serializer 的选择方式。机器人提醒不代表实现已合入。
+
+新人标记 false　已有活跃实现 PR，作者也已提交代码。
+
+依据　issue-3225 / comment-6275311553 / comment-6279371828 / pr-3375",r0_active_linked_pr_valid+r0_post_active_work_not_gfi,0,0,apache__hugegraph#3225@20261124T210654Z
+3235,pre_close,"[Bug] Stale schema caches on HStore Servers: updates stay invisible, appends get overwritten, new indexes miss data",VALID,ABSTAIN,ABSTAIN,abstain,false,,guard,issue-3235 / pr-3481,Resolution evidence is insufficient or contradicted. Review the original issue.,"PR #3481 已合入并改善缓存同步，但其 TODO 仍记录丢失追加和索引漏写，原帖也列举了这两种现象。#3376、#3383 仍在推进。
+
+新人标记 false　存在活跃关联 PR，且涉及多节点一致性和多个子问题。
+
+依据　issue-3235 / pr-3481 / pr-3376 / pr-3383",fix_evidence_guard,1,2400,apache__hugegraph#3235@20261119T114750Z
+2216,pre_close,Incorrectly range vertices/edges with barrier,LIKELY_FIXED,LIKELY_FIXED,LIKELY_FIXED,correct,,,rule,issue-2216 / pr-3483,A confirmed closing pull request has been merged with no subsequent reproduction report.,"PR #3483 已在截点前合入，明确针对 #2216 的 barrier 前后 range 被错误合并，说明同一回归用例修复前失败、修复后通过。
+
+依据　issue-2216 / pr-3483",r0_merged_closing_pr,0,0,apache__hugegraph#2216@20261119T082008Z
